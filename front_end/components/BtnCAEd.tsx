@@ -32,7 +32,7 @@ const BtnCAEd = ({
     )}
     <button
       type="submit"
-      disabled={valid}
+      disabled={valid || loading}
       className={`${NoCancel ? "w-full" : ""} ${
         valid || loading ? "opacity-50 cursor-not-allowed" : "cursor-pointer"
       } px-5 py-3.5 rounded-lg font-semibold bg-light-purple hover:bg-[#6b60ff]`}
