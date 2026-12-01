@@ -22,6 +22,8 @@ const Form_Log_in = () => {
 
   const handleLoginFun = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (!form.password.trim() || !form.email.trim())
+      return toast.error("Please fill all fields");
 
     setLoading(true);
     const result = await loginAndsignUpAction(form);

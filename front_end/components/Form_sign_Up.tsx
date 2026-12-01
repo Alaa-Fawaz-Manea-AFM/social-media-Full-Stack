@@ -9,6 +9,7 @@ import { useState } from "react";
 import { toast } from "react-toastify";
 import { useUserContext } from "@/context/MyState";
 import { loginAndsignUpAction } from "@/actions/auth";
+import { title } from "process";
 
 const Form_Log_Up = () => {
   const { setUser } = useUserContext();
@@ -57,10 +58,12 @@ const Form_Log_Up = () => {
   const handleLoginFun = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    if (fulfilledCount < 3) {
-      toast.error("Password must meet all security requirements!");
-      return;
-    }
+    if (!form.password.trim() || !form.email?.trim() || !form?.name.trim())
+      return toast.error("Please fill all fields");
+
+    if (fulfilledCount < 3)
+      return toast.error("Password must meet all requirements!");
+
     setLoading(true);
 
     const result = await loginAndsignUpAction(form);
