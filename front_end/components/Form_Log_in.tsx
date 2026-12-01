@@ -77,7 +77,7 @@ const Form_Log_in = () => {
           </span>
         </div>
       </div>
-      <BtnCAEd loading={loading} title="Sign Up" NoCancel />
+      <BtnCAEd loading={loading} title="Log In" NoCancel />
     </form>
   );
 };
