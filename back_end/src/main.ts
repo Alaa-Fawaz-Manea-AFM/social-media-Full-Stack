@@ -22,7 +22,7 @@ async function bootstrap() {
   app.use(morgan('dev'));
   app.use(json());
 
-  const allowedOrigins = [process.env.FRONT_END_URL, 'http://localhost:3000'];
+  const allowedOrigins = [process.env.FRONT_END_URL];
 
   app.enableCors({
     origin: allowedOrigins,
