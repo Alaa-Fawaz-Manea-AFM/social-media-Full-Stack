@@ -5,7 +5,7 @@ import { getUserId } from "@/lib/token";
 
 const LayoutAuth = async ({ children }: { children: React.ReactNode }) => {
   const userId = await getUserId();
-  if (!userId) redirect("/");
+  if (userId) return redirect("/");
   return (
     <div className="grid grid-cols-2 w-screen overflow-hidden h-screen">
       <div className="overflow-y-scroll col-span-2 md:col-span-1">

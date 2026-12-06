@@ -5,21 +5,20 @@ interface CustomJwtPayload extends jwt.JwtPayload {
   userId: string;
 }
 
-
 export const getUserId = async () => {
   const cookieStore = await cookies();
-
   const token = cookieStore.get("accessToken")?.value;
 
-  if (!token) return true;
+  if (!token) return null;
+
   try {
     const decoded = jwt.verify(
       token,
       process.env.JWT_SECRET_KEY!,
     ) as CustomJwtPayload;
 
-    return decoded?.userId;
+    return decoded?.userId ?? null;
   } catch {
-    return true;
+    return null;
   }
 };
