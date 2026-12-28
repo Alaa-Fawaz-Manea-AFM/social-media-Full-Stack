@@ -2,13 +2,9 @@
 import { useUserContext } from "@/context/MyState";
 import { useSocket } from "@/context/WsSocket";
 import { DOMAIN } from "@/utils/constants";
-// import { DOMAIN } from "@/lib/axios-server";
-// import { DOMAIN } from "@/utils/constants";
-// import { MessageSquare } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { BiChat } from "react-icons/bi";
 import { toast } from "react-toastify";
-// import toast from "react-hot-toast";
 const ButtonSendToChat = ({ id }: { id: string }) => {
   const router = useRouter();
   const { user } = useUserContext();

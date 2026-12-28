@@ -138,10 +138,7 @@ export default function PureWSChat() {
   }, [socket, user?.id, setAllOnline, setConversations]);
 
   return (
-    <div
-      className="no-scrollbar flex min-h-screen bg-black p-0 md:p-8 my-10 font-sans text-white"
-      // dir="rtl"
-    >
+    <div className="no-scrollbar flex min-h-screen bg-black p-0 md:p-8 my-10 font-sans text-white">
       <div
         className={`h-full min-h-0 w-full shrink-0 overflow-hidden border-l border-white/10 bg-black md:w-87.5 lg:w-100 ${
           dataHeader ? "hidden md:flex md:flex-col" : "flex flex-col"

@@ -1,6 +1,6 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { PrismaService } from '../prisma.service';
-import sendResponsive from 'src/utils/sendResponsive';
+import sendResponsive from '../utils/sendResponsive';
 
 @Injectable()
 export class MessageService {

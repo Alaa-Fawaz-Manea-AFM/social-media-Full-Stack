@@ -1,6 +1,6 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { PrismaService } from '../prisma.service';
-import sendResponsive from 'src/utils/sendResponsive';
+import sendResponsive from '../utils/sendResponsive';
 
 const select = {
   id: true,
@@ -13,14 +13,12 @@ const select = {
     select: {
       id: true,
       name: true,
-      // imageUrl: true,
     },
   },
   userB: {
     select: {
       id: true,
       name: true,
-      // imageUrl: true,
     },
   },
 };
@@ -66,7 +64,6 @@ export class ConversationService {
         lastMessageAt: conversation.lastMessageAt,
         createdAt: conversation.createdAt,
         name: receiver.name,
-        // imageUrl: receiver.imageUrl,
       },
       'Conversation ready',
     );
@@ -95,7 +92,6 @@ export class ConversationService {
           lastMessageAt: conv.lastMessageAt,
           createdAt: conv.createdAt,
           name: receiver.name,
-          // imageUrl: receiver.imageUrl,
         };
       }),
       'Get All Conversations successfully',
