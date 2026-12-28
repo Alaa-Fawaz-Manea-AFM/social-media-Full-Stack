@@ -171,7 +171,7 @@ export default function PureWSChat() {
             </div>
 
             <p className="text-lg font-medium text-zinc-300">
-              اختر محادثة لبدء المراسلة
+              Select a conversation to start messaging
             </p>
           </div>
         ) : (
