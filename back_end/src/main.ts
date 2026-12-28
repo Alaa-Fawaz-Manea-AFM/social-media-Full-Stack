@@ -1,4 +1,5 @@
 import { GlobalExceptionFilter } from './globalErrorHandler';
+import { ChatWsService } from './WS_Chat2/ChatWsService';
 import { ValidationPipe } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module';
@@ -17,6 +18,11 @@ async function bootstrap() {
       transform: true,
     }),
   );
+
+  const server = app.getHttpServer();
+  const wsServer = app.get(ChatWsService);
+  wsServer.setServer(server);
+
   app.useGlobalFilters(new GlobalExceptionFilter());
   app.use(cookieParser());
   app.use(morgan('dev'));

@@ -26,6 +26,7 @@ const NavLink = ({
             setToggle(arr.cat);
           }}
           key={arr.name}
+          className={`${arr.name === "Chat" ? "max-ssx:hidden" : ""} `}
         >
           <Link
             aria-label={arr.cat}

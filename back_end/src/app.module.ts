@@ -2,6 +2,7 @@ import { FollowerModule } from './follower/follower.module';
 import { PrismaServiceModule } from './prisma.module';
 import { HomeController } from './homePage.controller';
 import { SavedModule } from './saved/saved.module';
+import { ChatModule } from './WS_Chat2/ChatModule';
 import { PostModule } from './post/post.module';
 import { AuthModule } from './auth/auth.module';
 import { LikeModule } from './like/like.module';
@@ -23,6 +24,7 @@ import { APP_GUARD } from '@nestjs/core';
     UserModule,
     PostModule,
     LikeModule,
+    ChatModule,
     SavedModule,
     FollowerModule,
   ],

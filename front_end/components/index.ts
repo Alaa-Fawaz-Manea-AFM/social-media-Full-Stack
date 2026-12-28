@@ -16,6 +16,9 @@ export { default as Loader } from "./Loader";
 export { default as NavLink } from "./NavLink";
 
 export { default as BtnSeeMore } from "./BtnSeeMore";
+export { default as ChatSidebar } from "./SideBarChat";
+export { default as ChatMessages } from "./ChatMessages";
 export { default as CompHomePage } from "./CompHomePage";
 export { default as BtnPaginations } from "./BtnPaginations";
+export { default as ButtonSendToChat } from "./ButtonSendChat";
 export { default as Form_Update_Profile } from "./Form_Update_Profile";

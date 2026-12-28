@@ -23,7 +23,6 @@ const BtnEditPost = ({
   const handleRemovePostsFUN = async () => {
     setIsOpen(false);
     const result = await DataActions("delete", `posts/${post.id}`);
-    // const result = await removePostAction(post.id);
 
     if (result.success) {
       router.refresh();

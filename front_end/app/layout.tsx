@@ -1,10 +1,11 @@
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import NextTopLoader from "nextjs-toploader";
 import { Poppins } from "next/font/google";
+import WsSocket from "@/context/WsSocket";
 import MyState from "@/context/MyState";
 import { Metadata } from "next";
 import "./globals.css";
-import NextTopLoader from "nextjs-toploader";
 
 const poppins = Poppins({ subsets: ["latin"], weight: ["500"] });
 
@@ -20,7 +21,9 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => (
   <html lang="en">
     <body className={poppins.className} suppressHydrationWarning>
       <NextTopLoader color="#22c55e" height={3} showSpinner={false} />
-      <MyState>{children}</MyState>
+      <MyState>
+        <WsSocket>{children}</WsSocket>
+      </MyState>
       <ToastContainer position="top-center" autoClose={1500} />
     </body>
   </html>

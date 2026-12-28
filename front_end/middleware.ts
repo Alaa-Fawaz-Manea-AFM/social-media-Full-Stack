@@ -8,12 +8,18 @@ export function middleware(request: NextRequest) {
   const isSavedPage = pathname === "/saved";
   const isCreateUser = pathname === "/user/profile";
   const isCreatePost = pathname === "/post/create";
+  const isChatRoute = pathname.startsWith("/chat");
 
   const isEditUser = /^\/user\/edit\/[^/]+$/.test(pathname);
   const isEditPost = /^\/post\/edit\/[^/]+$/.test(pathname);
 
   const isProtectedRoute =
-    isSavedPage || isCreatePost || isCreateUser || isEditUser || isEditPost;
+    isSavedPage ||
+    isCreatePost ||
+    isCreateUser ||
+    isEditUser ||
+    isEditPost ||
+    isChatRoute;
 
   if (isProtectedRoute && !token) {
     return NextResponse.redirect(new URL("/log-in", request.url));
@@ -24,6 +30,7 @@ export function middleware(request: NextRequest) {
 
 export const config = {
   matcher: [
+    "/chat",
     "/saved",
     "/user/profile",
     "/user/edit/:id*",

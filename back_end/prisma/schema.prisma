@@ -22,11 +22,53 @@ model User {
   likes Like[]
   saved Saved[]
 
+  conversationsA Conversation[] @relation("userA")
+  conversationsB Conversation[] @relation("userB")
+
+  sentMessages     Message[] @relation("sender")
+  receivedMessages Message[] @relation("receiver")
+
   followers Follower[] @relation("followers")
   following Follower[] @relation("following")
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
+}
+
+model Conversation {
+  id String @id @default(cuid())
+
+  userAId String
+  userBId String
+
+  userA User @relation("userA", fields: [userAId], references: [id])
+  userB User @relation("userB", fields: [userBId], references: [id])
+
+  lastMessage   String   @default("")
+  lastMessageAt DateTime @default(now())
+
+  messages Message[]
+
+  createdAt DateTime?
+
+  @@unique([userAId, userBId])
+}
+
+model Message {
+  id      String @id @default(cuid())
+  content String
+
+  senderId       String
+  receiverId     String
+  conversationId String
+
+  sender       User         @relation("sender", fields: [senderId], references: [id])
+  receiver     User         @relation("receiver", fields: [receiverId], references: [id])
+  conversation Conversation @relation(fields: [conversationId], references: [id])
+
+  isRead Boolean @default(false)
+
+  createdAt DateTime @default(now())
 }
 
 model Saved {

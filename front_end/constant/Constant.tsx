@@ -3,12 +3,14 @@ import { IoImages } from "react-icons/io5";
 import { HiSaveAs } from "react-icons/hi";
 import { MdPeopleAlt } from "react-icons/md";
 import { LuImagePlus } from "react-icons/lu";
+import { BsChatDots } from "react-icons/bs";
 
 const navLink = [
   { icon: <FaHome size={30} />, name: "Home", cat: "" },
   { icon: <IoImages size={30} />, name: "Explore", cat: "explore" },
   { icon: <MdPeopleAlt size={32} />, name: "People", cat: "people" },
   { icon: <HiSaveAs size={35} />, name: "Saved", cat: "saved" },
+  { icon: <BsChatDots size={35} />, name: "Chat", cat: "chat" },
   {
     icon: <LuImagePlus size={30} />,
     name: "Create-Post",

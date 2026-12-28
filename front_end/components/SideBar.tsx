@@ -8,6 +8,7 @@ import { useRouter } from "next-nprogress-bar";
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { BsChatDots } from "react-icons/bs";
 
 const SideBar = () => {
   const { user } = useUserContext();
@@ -161,7 +162,37 @@ const SideBar = () => {
                 {toggleLogOut && (
                   <div className="absolute flex flex-col items-center space-y-4 p-5 right-0 rounded-xl top-14 ssx:hidden sidebar bg-[#1F1F22] z-50 min-w-60 max-w-60 shadow-xl">
                     <UserInfCercle user={user} />
-                    <div className="w-full pt-2">
+                    {/* <div className="flex w-full items-center gap-2 text-light-purple font-semibold cursor-pointer"> */}
+                    {/* <Link
+                      aria-label="chat"
+                      href="/chat"
+                      className={`${pathname === "chat" ? "bg-light-purple" : ""} flex w-full items-center gap-2 text-light-purple font-semibold cursor-pointer`}
+                    >
+                      <BsChatDots size={35} />
+                      <span>Chat</span>
+                    </Link> */}
+
+                    <Link
+                      aria-label="chat"
+                      href="/chat"
+                      className={`${
+                        pathname === "/chat" || pathname === "chat"
+                          ? "bg-light-purple text-white"
+                          : "text-light-purple"
+                      } group flex w-full items-center gap-5 rounded-lg px-3 py-2 font-semibold tracking-wider transition-colors cursor-pointer hover:bg-light-purple hover:text-white`}
+                    >
+                      <BsChatDots
+                        size={35}
+                        className={`${
+                          pathname === "/chat" || pathname === "chat"
+                            ? "text-white"
+                            : "text-light-purple"
+                        } shrink-0 transition-colors group-hover:text-white`}
+                      />
+                      <span>Chat</span>
+                    </Link>
+                    {/* </div> */}
+                    <div className="w-full p-2">
                       <BtnLogOutAndIn user={user} toggleMenu={toggleMenu} />
                     </div>
                   </div>
@@ -181,7 +212,7 @@ const SideBar = () => {
             )}
           </div>
 
-          <ul className="max-ssx:fixed max-ssx:grid max-ssx:grid-cols-5 left-0 bottom-0 px-5 bg-black/50 z-10 w-full ssx:my-5 ssx:flex ssx:flex-col ssx:h-full gap-2 ssx:gap-10">
+          <ul className="max-ssx:fixed max-ssx:grid max-ssx:grid-cols-5 left-0 bottom-0 px-5 bg-black/50 z-10 w-full ssx:my-5 ssx:flex ssx:flex-col ssx:h-full gap-2 ssx:gap-5">
             <NavLink toggleMenu={toggleMenu} pathname={pathname} />
           </ul>
 
