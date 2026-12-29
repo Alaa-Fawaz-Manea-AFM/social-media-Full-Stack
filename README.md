@@ -1,6 +1,6 @@
-# 💬 VIBE – Full-Stack Social Media Platform
+# 💬 Full-Stack Social Media Platform
 
-A modern and scalable Full-Stack Social Media Platform built with **Next.js** and **NestJS**, designed to provide users with an interactive social networking experience through dynamic posts, user relationships, likes, comments, and media sharing.
+A modern and scalable Full-Stack Social Media Platform built with **Next.js** and **NestJS**, designed to provide users with an interactive social networking experience through dynamic posts, user relationships, likes, real-time chat, and media sharing.
 
 ## 🌐 Live Demo & Project Links
 
@@ -12,11 +12,13 @@ A modern and scalable Full-Stack Social Media Platform built with **Next.js** an
 - **📰 Dynamic Activity Feed:** Browse and interact with posts shared by users.
 - **👥 Social Networking:** Follow and unfollow users and manage social relationships.
 - **❤️ Post Interactions:** Like posts and engage with other users' content.
+- **⚡ Real-Time Communication:** WebSocket-based communication for instant updates and real-time interactions.
+- **💬 Real-Time Chat:** Live messaging and instant communication between users (including ChatGPT integration).
 - **💬 Nested Comments:** Comment on posts and interact through nested discussions.
 - **📸 Media Uploads:** Upload and manage images using Cloudinary.
 - **👤 User Management:** Manage user profiles and social connections.
 - **📱 Responsive Design:** Modern and mobile-friendly interface with a clean and intuitive user experience.
-
+  
 ## 🛠️ Technical Stack
 
 ### Frontend
@@ -33,6 +35,12 @@ A modern and scalable Full-Stack Social Media Platform built with **Next.js** an
 - TypeScript
 - RESTful APIs
 - Class Validator
+
+### Real-Time Communication
+- WebSockets
+- Real-Time Events
+- Online Presence
+- Real-Time Messaging
 
 ### Database & ORM
 - PostgreSQL
@@ -104,7 +112,8 @@ Create a `.env.local` file inside the `front_end` directory:
 ```env
 NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME=
 NEXT_PUBLIC_CLOUDINARY_API_KEY=
-API_URL=
+NEXT_PUBLIC_WS_URL=
+NEXT_PUBLIC_BACK_URL=
 NODE_ENV=development
 ```
 
@@ -114,7 +123,8 @@ NODE_ENV=development
 |---|---|
 | `NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME` | Cloudinary cloud name |
 | `NEXT_PUBLIC_CLOUDINARY_API_KEY` | Public Cloudinary API key |
-| `API_URL` | Backend API base URL, used by server-side code |
+| `NEXT_PUBLIC_WS_URL` | Backend WebSocket server URL |
+| `NEXT_PUBLIC_BACK_URL` | Backend API base URL, used by server-side code |
 | `NODE_ENV` | Frontend application environment |
 
 ### 2. Backend Environment
@@ -250,4 +260,4 @@ Make sure to configure the required environment variables in the deployment sett
 
 ---
 
-**VIBE – A Full-Stack Social Media Platform built with Next.js, NestJS, PostgreSQL, Prisma, and Cloudinary.**
+** A Full-Stack Social Media Platform built with Next.js, NestJS, PostgreSQL, Prisma, and Cloudinary.**
