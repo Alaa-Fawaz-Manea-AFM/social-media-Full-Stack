@@ -205,7 +205,7 @@ const SideBar = () => {
             <NavLink toggleMenu={toggleMenu} pathname={pathname} />
           </ul>
 
-          <div className="max-ssx:hidden w-full">
+          <div className="max-ssx:hidden w-full ml-1s">
             <BtnLogOutAndIn user={user} toggleMenu={toggleMenu} />
           </div>
         </div>
