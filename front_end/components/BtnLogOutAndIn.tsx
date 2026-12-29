@@ -60,7 +60,7 @@ const BtnLogOutAndIn = ({ user, toggleMenu }: IBtnLog) => {
         <Link
           title="Log in"
           href="/log-in"
-          className="flex items-center ssx:pl-8 gap-3 cursor-pointer"
+          className="flex items-center gap-3 cursor-pointer"
         >
           <BiLogIn size={35} color="#877EFF" />
           {!toggleMenu && <span className="font-semibold text-xl">Log in</span>}
