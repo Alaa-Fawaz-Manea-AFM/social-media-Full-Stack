@@ -39,7 +39,6 @@ export default function ChatSidebar({
 
   return (
     <aside className="w-full h-full bg-black/95 border-r border-white/10 flex flex-col text-white select-none">
-      {/* Header & Search */}
       <div className="p-5 pb-4 border-b border-white/6 bg-linear-to-b from-zinc-950/90 to-black/60 backdrop-blur-md">
         <div className="flex justify-between items-center mb-5">
           <div className="flex items-center gap-2.5">
@@ -119,12 +118,10 @@ export default function ChatSidebar({
                   emitEvent("open_chat");
                 }}
               >
-                {/* Active Accent Bar */}
                 {active && (
                   <span className="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-9 bg-linear-to-b from-white via-zinc-200 to-zinc-500 rounded-r-full shadow-[0_0_12px_rgba(255,255,255,0.45)]" />
                 )}
 
-                {/* Avatar */}
                 <div className="relative shrink-0">
                   <div
                     className={`size-12 rounded-full p-[1.5px] transition-all duration-300 ${
@@ -147,7 +144,6 @@ export default function ChatSidebar({
                   )}
                 </div>
 
-                {/* Meta */}
                 <div className="flex-1 min-w-0 text-left">
                   <div className="flex justify-between items-center gap-2 mb-1">
                     <h3

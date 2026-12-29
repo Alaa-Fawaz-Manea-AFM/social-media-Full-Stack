@@ -162,16 +162,6 @@ const SideBar = () => {
                 {toggleLogOut && (
                   <div className="absolute flex flex-col items-center space-y-4 p-5 right-0 rounded-xl top-14 ssx:hidden sidebar bg-[#1F1F22] z-50 min-w-60 max-w-60 shadow-xl">
                     <UserInfCercle user={user} />
-                    {/* <div className="flex w-full items-center gap-2 text-light-purple font-semibold cursor-pointer"> */}
-                    {/* <Link
-                      aria-label="chat"
-                      href="/chat"
-                      className={`${pathname === "chat" ? "bg-light-purple" : ""} flex w-full items-center gap-2 text-light-purple font-semibold cursor-pointer`}
-                    >
-                      <BsChatDots size={35} />
-                      <span>Chat</span>
-                    </Link> */}
-
                     <Link
                       aria-label="chat"
                       href="/chat"
@@ -191,7 +181,6 @@ const SideBar = () => {
                       />
                       <span>Chat</span>
                     </Link>
-                    {/* </div> */}
                     <div className="w-full p-2">
                       <BtnLogOutAndIn user={user} toggleMenu={toggleMenu} />
                     </div>
@@ -212,7 +201,7 @@ const SideBar = () => {
             )}
           </div>
 
-          <ul className="max-ssx:fixed max-ssx:grid max-ssx:grid-cols-5 left-0 bottom-0 px-5 bg-black/50 z-10 w-full ssx:my-5 ssx:flex ssx:flex-col ssx:h-full gap-2 ssx:gap-5">
+          <ul className="max-ssx:fixed max-ssx:flex max-ssx:items-center max-ssx:justify-between max-ssx:h-16 max-ssx:px-2.5 max-ssx:mx-2 max-ssx:w-[calc(100%-1rem)] max-ssx:rounded-2xl max-ssx:bg-black/85 max-ssx:backdrop-blur-md max-ssx:border max-ssx:border-white/10 max-ssx:shadow-lg left-0 bottom-3 max-ssx:bottom-[calc(0.75rem+env(safe-area-inset-bottom))] z-20 ssx:my-5 ssx:flex ssx:flex-col ssx:h-full gap-1 ssx:gap-5">
             <NavLink toggleMenu={toggleMenu} pathname={pathname} />
           </ul>
 
