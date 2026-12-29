@@ -61,7 +61,7 @@ const SideBar = () => {
       <div
         className={`${
           toggleMenu ? "ssx:w-32" : "ssx:w-64"
-        } duration-300 justify-between items-center flex max-ssx:fixed bg-black/50 z-10 top-0 w-full max-w-screen-xl xxs:flex gap-5 ssx:flex-col ssx:h-screen ssx:items-start pb-5`}
+        } duration-300 justify-between items-center flex max-ssx:fixed bg-black/50 z-10 top-0 w-full max-w-screen-xl xxs:flex gap-5 ssx:flex-col ssx:h-screen ssx:items-start pb-5 ssx:pl-3`}
       >
         <div
           onClick={() => router.push("/")}
