@@ -43,7 +43,7 @@ const BtnLogOutAndIn = ({ user, toggleMenu }: IBtnLog) => {
           disabled={loading}
           title="Log Out"
           onClick={handleSignOut}
-          className={`${loading ? "opacity-5" : ""} flex items-center ssx:pl-8 gap-3 cursor-pointer`}
+          className={`${loading ? "opacity-5" : ""} flex items-center ssx:pl-3 gap-3 cursor-pointer`}
         >
           <Image
             width={35}

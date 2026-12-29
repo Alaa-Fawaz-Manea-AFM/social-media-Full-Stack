@@ -65,14 +65,14 @@ const SideBar = () => {
       >
         <div
           onClick={() => router.push("/")}
-          className="ssx:flex ssx:items-center ssx:justify-center w-full ssx:pt-10 px-5 py-2 cursor-pointer"
+          className="ssx:flex ssx:items-center ssx:justify-center ssx:mt-10 ml-2 mt-3 sx:ml-5 py-2 cursor-pointer"
         >
           <Image
             width={!toggleMenu ? 170 : 48}
             height={!toggleMenu ? 85 : 48}
             src={!toggleMenu ? Logo : Fav_icon}
             alt="snapgram"
-            className={`${toggleMenu ? "mr-5" : ""} max-ssx:hidden`}
+            className="max-ssx:hidden"
           />
           <Image
             src={Logo}
@@ -205,7 +205,7 @@ const SideBar = () => {
             <NavLink toggleMenu={toggleMenu} pathname={pathname} />
           </ul>
 
-          <div className="max-ssx:hidden w-full px-5">
+          <div className="max-ssx:hidden w-full">
             <BtnLogOutAndIn user={user} toggleMenu={toggleMenu} />
           </div>
         </div>
@@ -214,7 +214,7 @@ const SideBar = () => {
       <>
         <span
           onClick={handleToggle}
-          className="absolute z-10 max-ssx:hidden p-2 top-10 right-0 cursor-pointer"
+          className="absolute z-10 max-ssx:hidden p-2 right-1 top-11 cursor-pointer"
         >
           <GiHamburgerMenu size={30} />
         </span>

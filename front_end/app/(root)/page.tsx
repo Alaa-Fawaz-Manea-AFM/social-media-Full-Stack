@@ -24,14 +24,13 @@ const HomePage = async () => {
             <UserInfCercle home col key={user.id} user={user} />
           ))}
         </div>
-        {users?.data?.users > 0 && (
-          <Link
-            href="/people"
-            className="text-sm font-bold bg-light-purple hover:bg-[#6b63ffad] py-2.5 px-5 rounded-lg block text-center duration-300 transition-all active:scale-95 shadow-md shadow-[#877effb9]"
-          >
-            See More
-          </Link>
-        )}
+
+        <Link
+          href="/people"
+          className="text-sm font-bold bg-light-purple hover:bg-[#6b63ffad] py-2.5 px-5 rounded-lg block text-center duration-300 transition-all active:scale-95 shadow-md shadow-[#877effb9]"
+        >
+          See More
+        </Link>
       </div>
     </div>
   );
